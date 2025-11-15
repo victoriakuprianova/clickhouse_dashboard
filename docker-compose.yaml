@@ -1,0 +1,17 @@
+services:
+  ch_server:
+    image: clickhouse/clickhouse-server:25.4.13.22
+    ports:
+      - "8123:8123"
+    environment:
+      CLICKHOUSE_USER: click
+      CLICKHOUSE_PASSWORD: click
+      CLICKHOUSE_DB: learn_db
+      CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: 1
+    volumes:
+      - ./data/clickhouse/data:/var/lib/clickhouse
+   
+      
+
+
+
